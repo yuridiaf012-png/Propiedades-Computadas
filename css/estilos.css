@@ -1,0 +1,121 @@
+body{
+    background: #e77ca0;
+    color: white;
+    padding: 24px;
+}
+
+.mi-titulo {
+    text-align: center;
+    color: #000000;
+    font-size: 4rem;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ea00ff;
+}
+
+input{
+    width: 80 px;
+    padding: 5px;
+}
+
+button{
+    padding: 6px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.totales{
+    margin-top: 20px;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.nuevo {
+    margin-top: 30px;
+    background: #020617;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+.nuevo input {
+    margin: 5px;
+}
+
+
+
+
+.productos{
+    margin-top: 20px;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+label{
+    color: #000000;
+    font-weight: bold;
+}
+p{
+    color: #000000;
+}
+
+li{
+    color: #000000;
+}
+
+.header-personalizado, .card-header.bg-success {
+    background-color: #e60099 !important; 
+    border-bottom: 2px solid #0056b3; 
+    color: white !important;
+}
+
+.list-group-item{
+    background-color: #db57f0;
+    color: #000000;
+    font-weight: bold;
+}
+
+.card-body{
+    background-color: #db57f0;
+    color: #000000;
+}
+
+.text-success{
+    color: #000 !important;
+}
+
+h4{
+    color: #000;
+}
+
+.btn-success {
+    background-color: #0011ff !important; 
+    border-color: #000000 !important;   
+    color: rgb(255, 255, 255) !important;              
+    font-weight: bold !important;
+}
+
+.card{
+    border: 3px solid #000000 !important;
+    border-radius:8px ;
+}
+
+.table {
+    border: 3px solid #000000 !important; 
+    border-collapse: separate !important; 
+    border-radius: 12px !important;
+    
+}
